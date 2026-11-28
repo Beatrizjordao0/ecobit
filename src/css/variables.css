@@ -1,0 +1,39 @@
+:root {
+  --brand-green: #53ac59;
+  --brand-leaf: #3b8952;
+  --brand-forest: #0f684b;
+  --brand-petrol: #03484c;
+  --brand-ink: #1c232e;
+
+  --paper: #f7f8f3;
+  --white: #fff;
+  --wash: #edf3e8;
+  --mint: #ccebc7;
+  --ink: var(--brand-ink);
+  --muted: #455652;
+  --line: #d6ded3;
+  --on-dark: #ecf7ee;
+  --muted-dark: #c5e0dc;
+  --line-dark: #457779;
+  --coin-field: #0b513e;
+  --focus: #096a4b;
+
+  --font-display: "Coco Gothic", "Aptos Display", "Century Gothic", "Segoe UI", system-ui, sans-serif;
+  --font-text: "Helvetica LT Pro", "Aptos", "Segoe UI", system-ui, sans-serif;
+  --display-xl: clamp(3.15rem, 6.35vw, 6.35rem);
+  --display-lg: clamp(2.3rem, 4.5vw, 4.2rem);
+  --body-lg: clamp(1.0625rem, 1.6vw, 1.25rem);
+  --space-1: .5rem;
+  --space-2: .75rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-section: clamp(4.25rem, 8.3vw, 8rem);
+  --gutter: clamp(1.25rem, 4.25vw, 4.25rem);
+  --content-width: 76rem;
+  --header-height: 4.75rem;
+  --radius: 1rem;
+  --ease: cubic-bezier(.2, .7, .25, 1);
+  --duration: 180ms;
+}

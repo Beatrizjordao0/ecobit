@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça a EcoBit, startup de Paulista (PE) que desenvolve uma máquina de reciclagem de plástico e recompensa o descarte correto com créditos digitais.">
+  <meta name="theme-color" content="#f7f8f3">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="EcoBit | Reciclar plástico gera valor">
+  <meta property="og:description" content="Uma proposta de reciclagem que une coleta de plástico, créditos digitais e economia circular.">
+  <title>EcoBit | Reciclar plástico gera valor</title>
+  <link rel="icon" href="./src/imagens/simbolo-ecobit.png" type="image/png">
+  <link rel="stylesheet" href="./src/css/variables.css">
+  <link rel="stylesheet" href="./src/css/style.css">
+  <script defer src="./src/js/main.js"></script>
+  <script defer src="./src/js/animations.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="EcoBit, início">
+        <img src="./src/imagens/logo-ecobit.png" alt="" width="444" height="161">
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="menu-principal" aria-expanded="false" hidden>
+        <span>Menu</span><span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav id="menu-principal" class="site-nav" aria-label="Navegação principal">
+        <a href="#quem-somos">Quem somos</a>
+        <a href="#historia">Nossa história</a>
+        <a href="#proposta">Nossa proposta</a>
+        <a href="#equipe">Equipe</a>
+      </nav>
+      <a class="button button-outline header-action" href="#proposta">Como funciona</a>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section id="inicio" class="hero" aria-labelledby="titulo">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true"></span> Paulista, Pernambuco</p>
+          <h1 id="titulo">Reciclar plástico <em>gera valor.</em></h1>
+          <p class="hero-description">A EcoBit desenvolve uma máquina para coletar plástico e convertê-lo em Ecoins, créditos digitais que poderão ser trocados por benefícios em parceiros.</p>
+          <a class="button button-primary" href="#proposta">Conheça a proposta</a>
+        </div>
+        <figure class="hero-figure">
+          <div class="coin-display">
+            <div class="coin-orbit" aria-hidden="true"></div>
+            <div class="coin-guide" aria-hidden="true"></div>
+            <img src="./src/imagens/ecoin.png" alt="" width="520" height="506" fetchpriority="high">
+          </div>
+          <figcaption>
+            <span class="coin-name">Ecoin</span>
+            <span>Crédito por reciclagem</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="quem-somos" class="section about" aria-labelledby="titulo-quem">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <div>
+            <p class="eyebrow"><span aria-hidden="true"></span> Quem somos</p>
+            <h2 id="titulo-quem">Reciclagem mais perto de quem descarta.</h2>
+          </div>
+          <p>Somos uma startup de tecnologia ambiental de Paulista, em Pernambuco. Nosso trabalho combina pontos inteligentes de coleta, educação ambiental e recompensas para facilitar o descarte correto. A proposta aproxima moradores, cooperativas, empresas e poder público.</p>
+        </div>
+        <dl class="principles" data-reveal>
+          <div>
+            <dt>Missão</dt>
+            <dd>Aumentar a adesão à coleta seletiva e ajudar os recicláveis a chegarem ao destino certo.</dd>
+          </div>
+          <div>
+            <dt>Visão</dt>
+            <dd>Validar a solução em Paulista e ampliar seu alcance com parceiros em outras cidades de Pernambuco.</dd>
+          </div>
+          <div>
+            <dt>Propósito</dt>
+            <dd>Valorizar quem descarta corretamente e manter os materiais em circulação por mais tempo.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="historia" class="section history" aria-labelledby="titulo-historia">
+      <div class="container history-grid">
+        <div class="history-copy" data-reveal>
+          <p class="eyebrow"><span aria-hidden="true"></span> Como nascemos</p>
+          <h2 id="titulo-historia">A ideia começou no descarte.</h2>
+          <p class="history-lead">A coleta seletiva nem sempre está ao alcance de quem quer separar seus resíduos. Em Paulista, essa dificuldade levou à ideia de reunir em um mesmo ponto a entrega do plástico e a recompensa pelo descarte correto.</p>
+          <ol class="timeline" aria-label="Marcos do projeto">
+            <li><span class="timeline-year">2025</span><div><h3>A ideia ganha forma</h3><p>A primeira especificação do projeto reuniu a máquina de coleta e a conversão dos recicláveis em Ecoins.</p></div></li>
+            <li><span class="timeline-year">2026</span><div><h3>Uma usina portátil</h3><p>O plano de incubação detalhou a EcoMachine como uma usina portátil para processar plástico, com foco em PET, e previu testes de um piloto.</p></div></li>
+          </ol>
+        </div>
+        <figure class="history-photo" data-reveal>
+          <img src="./src/imagens/reuniao-ecobit.webp" alt="Participantes da EcoBit reunidos ao redor de uma mesa." width="900" height="840" loading="lazy" decoding="async">
+          <figcaption>Reunião da equipe em fevereiro de 2026</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="proposta" class="section proposal" aria-labelledby="titulo-proposta">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <div>
+            <p class="eyebrow"><span aria-hidden="true"></span> Nossa proposta</p>
+            <h2 id="titulo-proposta">Do plástico ao crédito.</h2>
+          </div>
+          <p>A EcoMachine é o ponto de coleta que estamos desenvolvendo para receber e processar plástico, com foco em garrafas PET. Veja como funciona o fluxo previsto.</p>
+        </div>
+        <ol class="process" aria-label="Etapas previstas de reciclagem" data-reveal>
+          <li>
+            <span class="step-number" aria-hidden="true">01</span>
+            <h3>Entregue o plástico</h3>
+            <p>A pessoa se identifica por QR Code e coloca o plástico elegível na EcoMachine.</p>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">02</span>
+            <h3>A máquina processa</h3>
+            <p>A EcoMachine identifica, pesa, tritura e compacta o material para facilitar seu encaminhamento à reciclagem.</p>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">03</span>
+            <h3>Receba Ecoins</h3>
+            <p>O plástico entregue gera créditos digitais, com previsão de troca por descontos, produtos ou serviços em parceiros.</p>
+          </li>
+        </ol>
+        <div class="impact" data-reveal>
+          <h3>Impacto esperado</h3>
+          <dl>
+            <div><dt>Coleta mais próxima</dt><dd>Levar pontos de entrega a locais do dia a dia, como escolas, condomínios e supermercados.</dd></div>
+            <div><dt>Mais material reaproveitado</dt><dd>Processar o plástico no próprio ponto de coleta, reduzindo seu volume antes do envio a cooperativas e recicladores.</dd></div>
+            <div><dt>Descarte rastreável</dt><dd>Registrar o tipo e o peso do material para acompanhar o volume recolhido e orientar ações de educação ambiental.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="equipe" class="section team" aria-labelledby="titulo-equipe">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <div>
+            <p class="eyebrow"><span aria-hidden="true"></span> Nossa equipe</p>
+            <h2 id="titulo-equipe">Quem faz a EcoBit.</h2>
+          </div>
+          <p>A equipe reúne pessoas de meio ambiente, ciência da computação e análise e desenvolvimento de sistemas.</p>
+        </div>
+        <div class="team-grid" data-reveal>
+          <figure class="team-photo">
+            <img src="./src/imagens/equipe-ecobit.webp" alt="Foto coletiva de participantes da EcoBit em uma sala de reunião." width="982" height="678" loading="lazy" decoding="async">
+            <figcaption>Registro coletivo da equipe em fevereiro de 2026</figcaption>
+          </figure>
+          <ul class="team-list">
+            <li><h3>Alamy Veríssimo Pereira Júnior</h3><p>Coordenação e meio ambiente</p></li>
+            <li><h3>Amaurayany Vitória Souza Porto</h3><p>Meio ambiente</p></li>
+            <li><h3>Beatriz Jordão Albuquerque</h3><p>Ciência da Computação</p></li>
+            <li><h3>Julia Evelyn Santiago de Holanda</h3><p>Ciência da Computação</p></li>
+            <li><h3>Ana Clara Borges de Andrade Mendes</h3><p>Análise e Desenvolvimento de Sistemas</p></li>
+            <li><h3>Jefferson Yuri da Silva Ferreira</h3><p>Análise e Desenvolvimento de Sistemas</p></li>
+            <li><h3>Jemerson Luiz da Silva</h3><p>Análise e Desenvolvimento de Sistemas</p></li>
+            <li><h3>José Renato Didier Bezerra de Melo Lira</h3><p>Análise e Desenvolvimento de Sistemas</p></li>
+            <li><h3>José Walisson Silva de Oliveira</h3><p>Análise e Desenvolvimento de Sistemas</p></li>
+            <li><h3>Natasha Maria Teixeira da Silva</h3><p>Análise e Desenvolvimento de Sistemas</p></li>
+            <li><h3>Yuri de Lima Gomes</h3><p>Análise e Desenvolvimento de Sistemas</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#inicio" aria-label="EcoBit, voltar ao início">
+            <img src="./src/imagens/logo-ecobit.png" alt="" width="444" height="161">
+          </a>
+          <p>Tecnologia ambiental para facilitar a coleta seletiva e valorizar quem recicla.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Navegação do rodapé">
+          <p class="footer-title">Explore</p>
+          <a href="#quem-somos">Quem somos</a>
+          <a href="#historia">Nossa história</a>
+          <a href="#proposta">Nossa proposta</a>
+          <a href="#equipe">Nossa equipe</a>
+        </nav>
+        <div class="footer-location">
+          <p class="footer-title">Nossa origem</p>
+          <p>Paulista, Pernambuco<br>Brasil</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <small>© EcoBit. Identidade visual e registros da equipe EcoBit.</small>
+        <a href="#inicio">Voltar ao início</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
